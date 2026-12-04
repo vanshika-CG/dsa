@@ -15,9 +15,6 @@ public:
                 oddsum += p.second;
         }
 
-        if (evensum == 0 || oddsum == 0)
-            return 0;
-
         return min(oddsum, evensum);
     }
 };
