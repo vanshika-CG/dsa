@@ -1,23 +1,22 @@
+
 class Solution {
 public:
     int maxOperations(vector<int>& nums, int k) {
-        sort(nums.begin(), nums.end());
-        int n = nums.size();
-        int i = 0, j = n - 1;
-        int ans = 0;
+        unordered_map<int, int> mp;
+        int count = 0;
 
-        while (i < j) {
-            int sum = nums[i] + nums[j];
+        for (int num : nums) {
+            int complement = k - num;
 
-            if (sum == k) {
-                ans++;
-                i++;
-                j--;
-            } else if (sum > k)
-                j--;
-            else
-                i++;
+            if (mp[complement] > 0) {
+                count++;
+                mp[complement]--;
+            }
+            else {
+                mp[num]++;
+            }
         }
-        return ans;
+
+        return count;
     }
 };
