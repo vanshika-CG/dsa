@@ -228,6 +228,7 @@ This repository is a collection of Data Structures and Algorithms problems solve
 | [1470-shuffle-the-array](https://github.com/vanshika-CG/dsa/tree/main/1470-shuffle-the-array/) | Easy |
 | [1652-defuse-the-bomb](https://github.com/vanshika-CG/dsa/tree/main/1652-defuse-the-bomb/) | Easy |
 | [1679-max-number-of-k-sum-pairs](https://github.com/vanshika-CG/dsa/tree/main/1679-max-number-of-k-sum-pairs/) | Medium |
+| [1710-maximum-units-on-a-truck](https://github.com/vanshika-CG/dsa/tree/main/1710-maximum-units-on-a-truck/) | Easy |
 | [1727-largest-submatrix-with-rearrangements](https://github.com/vanshika-CG/dsa/tree/main/1727-largest-submatrix-with-rearrangements/) | Medium |
 | [1732-find-the-highest-altitude](https://github.com/vanshika-CG/dsa/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/vanshika-CG/dsa/tree/main/1752-check-if-array-is-sorted-and-rotated/) | Easy |
@@ -333,6 +334,7 @@ This repository is a collection of Data Structures and Algorithms problems solve
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/vanshika-CG/dsa/tree/main/1337-the-k-weakest-rows-in-a-matrix/) | Easy |
 | [1346-check-if-n-and-its-double-exist](https://github.com/vanshika-CG/dsa/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
 | [1679-max-number-of-k-sum-pairs](https://github.com/vanshika-CG/dsa/tree/main/1679-max-number-of-k-sum-pairs/) | Medium |
+| [1710-maximum-units-on-a-truck](https://github.com/vanshika-CG/dsa/tree/main/1710-maximum-units-on-a-truck/) | Easy |
 | [1727-largest-submatrix-with-rearrangements](https://github.com/vanshika-CG/dsa/tree/main/1727-largest-submatrix-with-rearrangements/) | Medium |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/vanshika-CG/dsa/tree/main/1846-maximum-element-after-decreasing-and-rearranging/) | Medium |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/vanshika-CG/dsa/tree/main/1913-maximum-product-difference-between-two-pairs/) | Easy |
@@ -529,6 +531,7 @@ This repository is a collection of Data Structures and Algorithms problems solve
 | [0945-minimum-increment-to-make-array-unique](https://github.com/vanshika-CG/dsa/tree/main/0945-minimum-increment-to-make-array-unique/) | Medium |
 | [0948-bag-of-tokens](https://github.com/vanshika-CG/dsa/tree/main/0948-bag-of-tokens/) | Medium |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/vanshika-CG/dsa/tree/main/1217-minimum-cost-to-move-chips-to-the-same-position/) | Easy |
+| [1710-maximum-units-on-a-truck](https://github.com/vanshika-CG/dsa/tree/main/1710-maximum-units-on-a-truck/) | Easy |
 | [1727-largest-submatrix-with-rearrangements](https://github.com/vanshika-CG/dsa/tree/main/1727-largest-submatrix-with-rearrangements/) | Medium |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/vanshika-CG/dsa/tree/main/1846-maximum-element-after-decreasing-and-rearranging/) | Medium |
 | [1903-largest-odd-number-in-string](https://github.com/vanshika-CG/dsa/tree/main/1903-largest-odd-number-in-string/) | Easy |
