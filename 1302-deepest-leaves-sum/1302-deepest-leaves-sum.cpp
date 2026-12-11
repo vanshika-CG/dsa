@@ -14,29 +14,27 @@ class Solution {
 public:
     int deepestLeavesSum(TreeNode* root) {
         int sum = 0;
-
-        if(!root) return sum;
-
+        if (!root)
+            return sum;
         queue<TreeNode*> q;
         q.push(root);
 
         while (!q.empty()) {
-            int s = q.size();
             sum = 0;
+            int n = q.size();
 
-            for (int i = 0; i < s; i++) {
+            for (int i = 0; i < n; i++) {
                 TreeNode* top = q.front();
                 q.pop();
-
                 sum += top->val;
 
                 if (top->left)
                     q.push(top->left);
+
                 if (top->right)
                     q.push(top->right);
             }
         }
-
         return sum;
     }
 };
